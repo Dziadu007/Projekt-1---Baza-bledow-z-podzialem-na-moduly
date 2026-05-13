@@ -1,0 +1,18 @@
+2026-05-12    23:08:07
+-----------------------------
+status:       nowy
+severity:     średni
+
+reporter:     Lukasz Dziedzic
+-----------------------------
+title:        Ksdjd
+
+opis:
+pierwsz pruba utworzenia i edycji 
+
+-----------------------------
+2026-05-13    20:55:21
+Zmieniono reporter.
+Było:          reporter:     Lukasz Dzi
+
+zmieniono na:  reporter:     Lukasz Dziedzic

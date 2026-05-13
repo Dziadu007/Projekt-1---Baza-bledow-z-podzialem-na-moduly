@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Błąd logowania",
+        "severity": "wysoki",
+        "status": "otwarty",
+        "reporter": "Jan Kowalski"
+    },
+    {
+        "id": 2,
+        "title": "Niepoprawne wyświetlanie obrazków w galerii",
+        "severity": "średni",
+        "status": "w trakcie",
+        "reporter": "Anna Nowak"
+    },
+    {
+        "id": 3,
+        "title": "Literówka w panelu administracyjnym",
+        "severity": "niski",
+        "status": "zamknięty",
+        "reporter": "Piotr Wiśniewski"
+    },
+    {
+        "id": 4,
+        "title": "Aplikacja zawiesza się przy dużym pliku PDF",
+        "severity": "wysoki",
+        "status": "otwarty",
+        "reporter": "Karolina Mazur"
+    },
+    {
+        "id": 5,
+        "title": "Błąd przy resetowaniu hasła",
+        "severity": "średni",
+        "status": "w trakcie",
+        "reporter": "Marek Zieliński"
+    },
+    {
+        "id": 6,
+        "title": "Pierwsza pruba",
+        "severity": "wysoki",
+        "status": "otwarty",
+        "reporter": "Lukasz Dziezic"
+    }
+]

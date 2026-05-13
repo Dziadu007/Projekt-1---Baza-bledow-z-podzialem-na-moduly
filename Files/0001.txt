@@ -1,0 +1,11 @@
+2025-08-29    19:59:09
+-----------------------------
+status:       otwarty
+severity:     wysoki
+
+reporter:     Jan Kowalski
+-----------------------------
+title:        Nowy tytul
+
+opis: 
+Użytkownicy nie mogą się zalogować do systemu. Problem występuje od ostatniej aktualizacji.
