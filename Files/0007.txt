@@ -1,0 +1,11 @@
+2026-06-16    12:00:00
+-----------------------------
+status:       otwarty
+severity:     wysoki
+
+reporter:     Agnieszka Kowalczyk
+-----------------------------
+title:        Powiadomienia e-mail nie są wysyłane po rejestracji
+
+opis:
+Po pomyślnym ukończeniu procesu rejestracji nowy użytkownik nie otrzymuje e-maila powitalnego ani wiadomości z linkiem aktywacyjnym. Problem dotyczy wszystkich nowych kont założonych od wersji 2.4.1. Brak potwierdzenia e-mail uniemożliwia aktywację konta i blokuje dostęp do systemu.

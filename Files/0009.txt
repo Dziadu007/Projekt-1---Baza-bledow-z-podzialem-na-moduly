@@ -1,0 +1,11 @@
+2026-06-16    12:02:00
+-----------------------------
+status:       otwarty
+severity:     średni
+
+reporter:     Monika Wróbel
+-----------------------------
+title:        Sesja użytkownika wygasa zbyt szybko
+
+opis:
+Sesja zalogowanego użytkownika kończy się po około 5 minutach bezczynności, niezależnie od ustawień konfiguracyjnych. Dotyczy to przede wszystkim użytkowników wypełniających długie formularze, którzy tracą wprowadzone dane po automatycznym wylogowaniu. Oczekiwany czas sesji to 30 minut.

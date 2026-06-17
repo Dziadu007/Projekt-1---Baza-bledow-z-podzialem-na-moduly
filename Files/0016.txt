@@ -1,0 +1,11 @@
+2026-06-16    12:09:00
+-----------------------------
+status:       otwarty
+severity:     niski
+
+reporter:     Damian Piotrowicz
+-----------------------------
+title:        Licznik produktów w koszyku nie aktualizuje się w czasie rzeczywistym
+
+opis:
+Ikona koszyka widoczna w nagłówku strony nie odzwierciedla na bieżąco liczby dodanych produktów. Aktualizacja następuje dopiero po ręcznym odświeżeniu strony przez użytkownika. Błąd dotyczy wyłącznie widoku desktopowego; na urządzeniach mobilnych licznik działa poprawnie.

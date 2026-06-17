@@ -1,0 +1,11 @@
+2026-06-16    12:04:00
+-----------------------------
+status:       otwarty
+severity:     średni
+
+reporter:     Katarzyna Dąbrowska
+-----------------------------
+title:        Mapa na stronie kontaktu nie ładuje się na urządzeniach mobilnych
+
+opis:
+Osadzona mapa Google Maps na podstronie Kontakt wyświetla się prawidłowo na komputerach stacjonarnych, natomiast na smartfonach i tabletach widoczny jest jedynie szary prostokąt z komunikatem o błędzie. Problem potwierdzono na przeglądarkach Chrome i Safari w systemach Android i iOS.

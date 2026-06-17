@@ -1,0 +1,11 @@
+2026-06-16    12:05:00
+-----------------------------
+status:       otwarty
+severity:     wysoki
+
+reporter:     Bartosz Lewandowski
+-----------------------------
+title:        Przycisk Usun konto nie wymaga potwierdzenia
+
+opis:
+Kliknięcie przycisku Usuń konto w ustawieniach profilu powoduje natychmiastowe i nieodwracalne usunięcie konta bez wyświetlenia jakiegokolwiek okna dialogowego z prośbą o potwierdzenie. Stanowi to poważne ryzyko przypadkowej utraty danych przez użytkownika.

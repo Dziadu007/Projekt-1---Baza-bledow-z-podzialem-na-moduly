@@ -1,0 +1,11 @@
+2026-06-16    12:08:00
+-----------------------------
+status:       otwarty
+severity:     wysoki
+
+reporter:     Joanna Kamińska
+-----------------------------
+title:        Błąd 500 przy próbie zmiany adresu e-mail
+
+opis:
+Próba zmiany adresu e-mail w ustawieniach konta kończy się błędem HTTP 500 (Internal Server Error). W logach serwera widoczny jest wyjątek związany z zapytaniem do bazy danych przy weryfikacji unikalności nowego adresu. Użytkownik nie jest informowany o przyczynie błędu – widzi jedynie pustą stronę.

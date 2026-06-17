@@ -1,0 +1,11 @@
+2025-08-29    19:59:09
+-----------------------------
+ststus:       zamknięty
+severity:     niski
+
+reporter:     Piotr Wiśniewski
+-----------------------------
+title:        Literówka w panelu administracyjnym
+
+opis:
+W panelu administracyjnym występuje błąd językowy w etykiecie przycisku.

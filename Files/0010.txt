@@ -1,0 +1,11 @@
+2026-06-16    12:03:00
+-----------------------------
+status:       w trakcie
+severity:     wysoki
+
+reporter:     Rafał Krawczyk
+-----------------------------
+title:        Eksport danych do CSV generuje puste pliki
+
+opis:
+Funkcja eksportu listy użytkowników lub zamówień do formatu CSV kończy się pozornym sukcesem (wyświetlany jest komunikat Pobieranie zakończone), jednak wygenerowany plik jest całkowicie pusty. Błąd pojawia się niezależnie od liczby rekordów wybranych do eksportu.

@@ -1,0 +1,11 @@
+2026-06-16    12:06:00
+-----------------------------
+status:       w trakcie
+severity:     średni
+
+reporter:     Natalia Szymańska
+-----------------------------
+title:        Filtrowanie wyników wyszukiwania nie działa poprawnie
+
+opis:
+Po zastosowaniu filtrów (np. zakresu cen, kategorii lub daty) na liście wyników wyszukiwania część rekordów spełniających kryteria nie jest wyświetlana, a niektóre nieodpowiadające filtrowi rekordy pozostają widoczne. Błąd udało się odtworzyć przy użyciu co najmniej dwóch aktywnych filtrów jednocześnie.

@@ -1,0 +1,114 @@
+[
+    {
+        "id": 1,
+        "title": "Błąd logowania",
+        "severity": "niski",
+        "status": "otwarty",
+        "reporter": "Jan Kowalski"
+    },
+    {
+        "id": 2,
+        "title": "Niepoprawne wyświetlanie obrazków w galerii",
+        "severity": "średni",
+        "status": "w trakcie",
+        "reporter": "Anna Nowak"
+    },
+    {
+        "id": 3,
+        "title": "Literówka w panelu administracyjnym",
+        "severity": "niski",
+        "status": "zamknięty",
+        "reporter": "Piotr Wiśniewski"
+    },
+    {
+        "id": 4,
+        "title": "Aplikacja zawiesza się przy dużym pliku PDF",
+        "severity": "wysoki",
+        "status": "otwarty",
+        "reporter": "Karolina Mazur"
+    },
+    {
+        "id": 5,
+        "title": "Błąd przy resetowaniu hasła",
+        "severity": "średni",
+        "status": "w trakcie",
+        "reporter": "Marek Zieliński"
+    },
+    {
+        "id": 6,
+        "title": "Pierwsza pruba",
+        "severity": "wysoki",
+        "status": "otwarty",
+        "reporter": "Lukasz Dziezic"
+    },
+    {
+        "id": 7,
+        "title": "Powiadomienia e-mail nie są wysyłane po rejestracji",
+        "severity": "wysoki",
+        "status": "otwarty",
+        "reporter": "Agnieszka Kowalczyk"
+    },
+    {
+        "id": 8,
+        "title": "Brak walidacji pola \"telefon\" w formularzu kontaktowym",
+        "severity": "niski",
+        "status": "otwarty",
+        "reporter": "Tomasz Jabłoński"
+    },
+    {
+        "id": 9,
+        "title": "Sesja użytkownika wygasa zbyt szybko",
+        "severity": "średni",
+        "status": "otwarty",
+        "reporter": "Monika Wróbel"
+    },
+    {
+        "id": 10,
+        "title": "Eksport danych do CSV generuje puste pliki",
+        "severity": "wysoki",
+        "status": "w trakcie",
+        "reporter": "Rafał Krawczyk"
+    },
+    {
+        "id": 11,
+        "title": "Mapa na stronie kontaktu nie ładuje się na urządzeniach mobilnych",
+        "severity": "średni",
+        "status": "otwarty",
+        "reporter": "Katarzyna Dąbrowska"
+    },
+    {
+        "id": 12,
+        "title": "Przycisk \"Usuń konto\" nie wymaga potwierdzenia",
+        "severity": "wysoki",
+        "status": "otwarty",
+        "reporter": "Bartosz Lewandowski"
+    },
+    {
+        "id": 13,
+        "title": "Filtrowanie wyników wyszukiwania nie działa poprawnie",
+        "severity": "średni",
+        "status": "w trakcie",
+        "reporter": "Natalia Szymańska"
+    },
+    {
+        "id": 14,
+        "title": "Zdjęcia profilowe nie są skalowane po przesłaniu",
+        "severity": "niski",
+        "status": "otwarty",
+        "reporter": "Michał Woźniak"
+    },
+    {
+        "id": 15,
+        "title": "Błąd 500 przy próbie zmiany adresu e-mail",
+        "severity": "wysoki",
+        "status": "otwarty",
+        "reporter": "Joanna Kamińska"
+    },
+    {
+        "id": 16,
+        "title": "Licznik produktów w koszyku nie aktualizuje się w czasie rzeczywistym",
+        "severity": "niski",
+        "status": "otwarty",
+        "reporter": "Damian Piotrowicz"
+    }
+]

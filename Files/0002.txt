@@ -1,0 +1,11 @@
+2025-08-29    19:59:09 
+-----------------------------
+ststus:       w trakcie
+severity:     wysoki
+
+reporter:     Anna Nowak
+-----------------------------
+title:        Niepoprawne wyświetlanie obrazków w galerii
+
+opis:
+Galeria nie renderuje obrazków poprawnie na niektórych urządzeniach mobilnych.

@@ -1,0 +1,11 @@
+2026-06-16    12:01:00
+-----------------------------
+status:       otwarty
+severity:     niski
+
+reporter:     Tomasz Jabłoński
+-----------------------------
+title:        Brak walidacji pola telefon w formularzu kontaktowym
+
+opis:
+Pole numeru telefonu w formularzu kontaktowym przyjmuje dowolne znaki, w tym litery i znaki specjalne, bez żadnej walidacji po stronie frontendu ani backendu. W efekcie do bazy danych trafiają niepoprawne dane, co utrudnia późniejszy kontakt z użytkownikiem.

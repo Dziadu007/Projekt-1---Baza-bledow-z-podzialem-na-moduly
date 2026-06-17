@@ -1,0 +1,11 @@
+2026-06-16    12:07:00
+-----------------------------
+status:       otwarty
+severity:     niski
+
+reporter:     Michał Woźniak
+-----------------------------
+title:        Zdjęcia profilowe nie są skalowane po przesłaniu
+
+opis:
+Przesłane przez użytkownika zdjęcie profilowe jest zapisywane w oryginalnej rozdzielczości bez żadnej kompresji ani przeskalowania. Powoduje to bardzo długi czas ładowania stron zawierających awatary użytkowników oraz niepotrzebne obciążenie serwera i nadmierne zużycie miejsca na dysku.
