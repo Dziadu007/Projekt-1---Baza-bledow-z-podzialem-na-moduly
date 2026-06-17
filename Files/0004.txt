@@ -9,3 +9,15 @@ title:        Aplikacja zawiesza się przy dużym pliku PDF
 
 opis:
 Aplikacja przestaje odpowiadać po próbie otwarcia dużego pliku PDF.
+
+2025-08-29    19:59:09
+-----------------------------
+ststus:       otwarty
+severity:     wysoki
+
+reporter:     Karolina Mazur
+-----------------------------
+title:        Aplikacja zawiesza się przy dużym pliku PDF
+
+opis:
+Aplikacja przestaje odpowiadać po próbie otwarcia dużego pliku PDF.

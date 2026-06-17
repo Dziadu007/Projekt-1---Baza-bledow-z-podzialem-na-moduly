@@ -57,3 +57,62 @@ opis:Druga pruba edycji pojedynczego zgloszenia
 
 zmieniono na:
 Poprawiona pruba edycji pojedynczego zgloszenia
+2026-05-12    23:08:07
+-----------------------------
+status:       otwarty
+severity:     średni
+
+reporter:     Lukasz Dziezic
+-----------------------------
+title:        Pierwsza pruba
+
+opis:
+Poprawiona pruba edycji pojedynczego zgloszenia
+
+-----------------------------
+2026-05-13    20:59:45
+Zmieniono tytul.
+Było:          title:        Ksdjd
+
+zmieniono na:  title:        Pierwsza pruba
+
+-----------------------------
+2026-05-13    20:59:59
+Zmieniono status.
+Było:          status:       nowy
+
+zmieniono na:  status:       otwarty
+
+-----------------------------
+2026-05-13    21:00:18
+Zmieniono reporter.
+Było:          reporter:     Lukasz Dzi
+
+zmieniono na:  reporter:     Lukasz Dziezic
+
+-----------------------------
+2026-05-13    21:28:56
+Zmieniono opis.
+Było:
+pierwsz pruba utworzenia i edycji 
+
+zmieniono na:
+Pierwsza pruba edycji utworzonego pliku
+
+-----------------------------
+2026-05-13    23:20:57
+Zmieniono opis.
+Było:
+opis:Pierwsza pruba edycji utworzonego pliku
+
+zmieniono na:
+Druga pruba edycji pojedynczego zgloszenia
+
+-----------------------------
+2026-05-13    23:36:46
+Zmieniono opis.
+Było:
+opis:Druga pruba edycji pojedynczego zgloszenia
+
+zmieniono na:
+Poprawiona pruba edycji pojedynczego zgloszenia

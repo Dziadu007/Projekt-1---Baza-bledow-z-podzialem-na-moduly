@@ -9,3 +9,15 @@ title:        Błąd przy resetowaniu hasła
 
 opis:
 Funkcja resetowania hasła nie działa poprawnie — użytkownicy nie otrzymują linku.
+
+2025-08-29    19:59:09
+-----------------------------
+ststus:       w trakcie
+severity:     średni
+
+reporter:     Marek Zieliński
+-----------------------------
+title:        Błąd przy resetowaniu hasła
+
+opis:
+Funkcja resetowania hasła nie działa poprawnie — użytkownicy nie otrzymują linku.
