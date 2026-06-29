@@ -2,6 +2,7 @@
 import file_manager
 import edit_text
 import operator
+import edit_file
 
 
 def lista(lis=None,p='',wp=1,s='',ws=1,k=0,sz='',nr='',rep='',r=False,strona=0,na_stronie=5):
@@ -43,6 +44,7 @@ def lista(lis=None,p='',wp=1,s='',ws=1,k=0,sz='',nr='',rep='',r=False,strona=0,n
     wp=mapa['w'].get(wp,lambda a,b: True)   # zawsze przepuszcza
     ws=mapa['w'].get(ws,lambda a,b: True)   # zawsze przepuszcza
     rob=[]
+    rob_strony=[]
     wyniki=[]
        
     klucz=mapa['k'].get(k,0)                # domyślnie sortuj po ID
@@ -61,24 +63,84 @@ def lista(lis=None,p='',wp=1,s='',ws=1,k=0,sz='',nr='',rep='',r=False,strona=0,n
                 wyniki.append(dane)
 #                print(' ║'+f'{id:04}'.center(6)+'║'+f' {t}'.ljust(45) +'║'+f'{se}'.center(11)+'║'+f'{st}'.center(11)+'║'+f' {re}'.ljust(20)+'║') 
     
-    start = strona * na_stronie
-    koniec = start + na_stronie
-
-    if wyniki:
-        print(' ╔'+'═'*6+'╦'+'═'*45+'╦'+'═'*11+'╦'+'═'*11+'╦'+'═'*20+'╗')
-        print(' ║'+'ID'.center(6)+'║'+'Opis bledu'.center(45) +'║'+'Priorytet'.center(11)+'║'+'Status'.center(11)+'║'+'Reporter'.center(20)+'║')
-        print(' ╠'+'═'*6+'╬'+'═'*45+'╬'+'═'*11+'╬'+'═'*11+'╬'+'═'*20+'╣')
-
-        for dane in wyniki[start:koniec]:
-            id,t,se,st,re = dane.values()
-            t=t[:43]
-            print(' ║'+f'{id:04}'.center(6)+'║'+f' {t}'.ljust(45) +'║'+f'{se}'.center(11)+'║'+f'{st}'.center(11)+'║'+f' {re}'.ljust(20)+'║')
     
-        print(' ╚'+'═'*6+'╩'+'═'*45+'╩'+'═'*11+'╩'+'═'*11+'╩'+'═'*20+'╝')
-        if len(wyniki) > na_stronie:
-            liczba_stron = (len(wyniki) + na_stronie - 1) // na_stronie
-            print(f'Strona {strona + 1}/{max(1, liczba_stron)} 'f'({len(wyniki)} rekordów)')
-        else:
-            print(f'  ({len(wyniki)} rekordów)'.rjust(100))
-   
-    return rob 
+
+    if strona >= len(wyniki)/na_stronie:
+        print(f'  Podana strona "{strona}" nie istnieje')
+    else:
+        while True:
+
+            start = strona * na_stronie
+            koniec = start + na_stronie
+
+            if wyniki:
+                print(' ╔'+'═'*6+'╦'+'═'*45+'╦'+'═'*11+'╦'+'═'*11+'╦'+'═'*20+'╗')
+                print(' ║'+'ID'.center(6)+'║'+'Opis bledu'.center(45) +'║'+'Priorytet'.center(11)+'║'+'Status'.center(11)+'║'+'Reporter'.center(20)+'║')
+                print(' ╠'+'═'*6+'╬'+'═'*45+'╬'+'═'*11+'╬'+'═'*11+'╬'+'═'*20+'╣')
+
+                for dane in wyniki[start:koniec]:
+                    id,t,se,st,re = dane.values()
+                    t=t[:43]
+                    rob_strony.append(id)
+                    print(' ║'+f'{id:04}'.center(6)+'║'+f' {t}'.ljust(45) +'║'+f'{se}'.center(11)+'║'+f'{st}'.center(11)+'║'+f' {re}'.ljust(20)+'║')
+            
+                print(' ╚'+'═'*6+'╩'+'═'*45+'╩'+'═'*11+'╩'+'═'*11+'╩'+'═'*20+'╝')
+                if len(wyniki) <= na_stronie:
+                    print(f'  ({len(wyniki)} rekordów)'.rjust(100))
+                    input()
+                else:   
+                    liczba_stron = (len(wyniki) + na_stronie - 1) // na_stronie
+                    print(f'  Strona {strona + 1}/{max(1, liczba_stron)} 'f'({len(wyniki)} rekordów)')
+                    print()
+                strona = edit_file.menu_strony(strona,liczba_stron,na_stronie,wyniki)
+            
+            '''
+                    Dodać zaleznosc : 
+                        jeżeli liczba wynikow jest mniejsza niz na_stronie to nieporzebna jest menu zmiany strony.
+                        wydaje mi sie na razei ze powinienem to dodac do funkcji edit_file.menu_strony
+
+            '''    
+
+            
+            '''
+                    if strona == 0:
+                        print ('nastepna strona  -  [N]  '.rjust(100))
+                        print (' aby zakonczyc  -  0')
+                    elif 0 < strona < liczba_stron - 1:
+                        print('  poprzednia strona  -  [P]',' '*40,'nastepna strona  -  [N]')
+                        print (' aby zakonczyc  -  0')
+                    elif strona == liczba_stron - 1:
+                        print ('poprzednia strona  -  [P]  '.rjust(100))
+
+                        
+#############################################################################
+                    print(' '*40,rob_strony)  
+#############################################################################
+# test
+# ###########################################################################
+                    
+                    kierunek=input().lower()
+                    if kierunek == 'n' and strona < liczba_stron - 1:
+                        strona += 1
+                        rob_strony=[]
+                        continue
+                    elif kierunek == 'p' and strona > 0:
+                        strona -= 1
+                        continue
+                        rob_strony=[]
+                    elif kierunek == '0':
+                        print('koniec')
+                        input()
+                        return rob
+                    else:
+                        print('Błąd')
+                        continue
+            else:
+                print('Nie znaleziono')
+        '''
+            
+    return rob, rob_strony, wyniki, strona
+
+#########
+#
+#   rob_strony dodany aby przechowywal w pamieci nr aktualnie wyswietlanych rekordow.
